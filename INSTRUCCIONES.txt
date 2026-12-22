@@ -1,0 +1,23 @@
+PAQUETE SEO INICIAL — ESTRELLA AUSTRAL CONSULTORES
+
+CONTENIDO
+- 6 páginas de servicios, cada una en su carpeta con index.html.
+- robots.txt
+- sitemap.xml
+- SEO-HEAD-PARA-INDEX.txt con los metadatos sugeridos para la portada.
+
+CÓMO SUBIR A GITHUB
+1. Descarga y descomprime el ZIP.
+2. En el repositorio Consultora-Estrella-Austral, abre Add file > Upload files.
+3. Sube las carpetas de servicios y los archivos robots.txt y sitemap.xml a la raíz del repositorio (al mismo nivel que index.html).
+4. Confirma el commit en la rama main. GitHub Pages publicará los archivos si la configuración actual apunta a main/root.
+5. Edita index.html y agrega enlaces visibles a estas páginas en el menú y/o sección Servicios. Usa SEO-HEAD-PARA-INDEX.txt para reemplazar el título y la descripción; conserva intactos el formulario Web3Forms y su JavaScript.
+6. El dominio canónico ya fue confirmado: https://estrellaaustralconsultores.cl (sin www). El sitio redirige automáticamente desde www hacia esta dirección. Mantén esta variante en todas las URL canónicas y en sitemap.xml.
+7. Después de publicar, abre cada URL en el navegador y prueba el formulario original de cotización.
+8. En Google Search Console, inspecciona la portada y las seis URLs; luego envía /sitemap.xml.
+
+IMPORTANTE
+- No reemplaces el index.html completo con ninguna de estas páginas. Son páginas nuevas y complementarias.
+- El formulario original de Web3Forms no se ha modificado.
+- Revisa que cada servicio descrito esté efectivamente disponible antes de publicar.
+- No se promete una posición específica en Google. La indexación y el posicionamiento dependen de Google y de la calidad/autoridad del sitio.

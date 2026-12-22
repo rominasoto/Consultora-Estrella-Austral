@@ -1,0 +1,17 @@
+CAMBIOS PROPUESTOS PARA EL <head> DE index.html
+
+El dominio principal ya fue confirmado: https://estrellaaustralconsultores.cl (sin www). La versión con www redirige automáticamente a esta dirección. Usa esta misma variante en todos los enlaces canónicos.
+
+Sustituye el <title> y la meta description actuales por:
+<title>Estrella Austral Consultores | Asesoría Educativa, Ley Karin, Ley TEA y Capacitación</title>
+<meta name="description" content="Asesoría educativa en PEI, PME y RICE, convivencia e inclusión, capacitación en Ley Karin y Ley TEA, bienestar laboral y diseño institucional. La Araucanía y todo Chile.">
+<link rel="canonical" href="https://estrellaaustralconsultores.cl/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:site_name" content="Estrella Austral Consultores">
+<meta property="og:title" content="Estrella Austral Consultores | Asesoría Educativa y Capacitación">
+<meta property="og:description" content="Asesoría educativa, convivencia e inclusión, capacitación y bienestar laboral para instituciones de La Araucanía y Chile.">
+<meta property="og:url" content="https://estrellaaustralconsultores.cl/">
+
+No agregué datos estructurados a la portada porque debemos confirmar los datos públicos exactos y el tipo de entidad antes de declararlos. Las páginas de servicio sí incluyen schema Service con datos de contacto y cobertura publicados en el sitio.
