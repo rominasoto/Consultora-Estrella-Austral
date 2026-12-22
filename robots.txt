@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://estrellaaustralconsultores.cl/sitemap.xml
+Sitemap: https://www.estrellaaustralconsultores.cl/sitemap.xml
