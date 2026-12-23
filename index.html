@@ -19,7 +19,7 @@
     "@type": "Organization",
     "name": "Estrella Austral Consultores",
     "url": "https://www.estrellaaustralconsultores.cl/",
-    "email": "contacto@estrellaustralconsultores.cl",
+    "email": "contacto@estrellaaustralconsultores.cl",
     "telephone": "+56945214561",
     "areaServed": [
       { "@type": "AdministrativeArea", "name": "La Araucanía, Chile" },
@@ -65,6 +65,11 @@
   </script>
 
   <style>
+    html, body {
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
     body {
       background-color: #FDFBF7;
       color: #132544;
@@ -97,7 +102,7 @@
     }
   </style>
 </head>
-<body class="bg-warmWhite text-deepBlue antialiased selection:bg-softPink selection:text-deepBlue">
+<body class="bg-warmWhite text-deepBlue antialiased overflow-x-hidden selection:bg-softPink selection:text-deepBlue">
 
   <!-- =====================================================================
 1. HEADER / MENÚ DE NAVEGACIÓN FIJO (AZUL PROFUNDO + DORADO)
@@ -108,7 +113,7 @@
         
         <!-- Logo SVG Estrella Austral -->
         <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
-          <div class="w-11 h-11 rounded-xl bg-deepBlueLight border border-goldAccent/50 flex items-center justify-center shadow-inner group-hover:border-goldAccent transition-colors">
+          <div class="w-11 h-11 rounded-xl bg-deepBlueLight border border-goldAccent/50 flex items-center justify-center shadow-inner group-hover:border-goldAccent transition-colors shrink-0">
             <svg class="w-7 h-7 text-goldAccent transition-transform duration-500 group-hover:rotate-45" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M32 4L37.5 24.5L58 30L37.5 35.5L32 56L26.5 35.5L6 30L26.5 24.5L32 4Z" fill="currentColor"/>
               <path d="M32 14L35 27L48 30L35 33L32 46L29 33L16 30L29 27L32 14Z" fill="#FDFBF7" fill-opacity="0.35"/>
@@ -165,7 +170,7 @@
     </div>
 
     <!-- Menú Desplegable Móvil -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-deepBlue border-t border-goldAccent/20 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+    <div id="mobile-menu" class="hidden lg:hidden bg-deepBlue border-t border-goldAccent/20 px-4 pt-3 pb-6 space-y-2 shadow-xl max-h-[calc(100vh-5rem)] overflow-y-auto">
       <a href="#inicio" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Inicio</a>
       <a href="#nosotros" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Nosotros y Dirección</a>
       <div class="px-4 pt-2 pb-1 text-xs font-bold uppercase tracking-wider text-goldAccent">Nuestros servicios</div>
@@ -190,7 +195,7 @@
   <!-- =====================================================================
 2. HERO SECTION (BLANCO CÁLIDO + ACENTOS LAVANDA, DORADO Y ROSA)
        ===================================================================== -->
-  <section id="inicio" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden hero-pattern">
+  <section id="inicio" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden hero-pattern scroll-mt-24">
     <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-lavenderCard/70 blur-3xl pointer-events-none"></div>
     <div class="absolute bottom-10 -left-20 w-80 h-80 rounded-full bg-softPinkLight/80 blur-3xl pointer-events-none"></div>
 
@@ -269,7 +274,7 @@
             </div>
 
             <div class="flex items-center gap-3 mb-6">
-              <div class="w-12 h-12 rounded-2xl bg-goldAccent/15 border border-goldAccent flex items-center justify-center">
+              <div class="w-12 h-12 rounded-2xl bg-goldAccent/15 border border-goldAccent flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-star text-goldAccent text-xl"></i>
               </div>
               <div>
@@ -280,28 +285,28 @@
 
             <ul class="space-y-4 text-sm">
               <li class="flex items-start gap-3 p-3 rounded-2xl bg-deepBlueLight/70 border border-white/10">
-                <i class="fa-solid fa-check-circle text-goldAccent mt-0.5"></i>
+                <i class="fa-solid fa-check-circle text-goldAccent mt-0.5 shrink-0"></i>
                 <div>
                   <span class="font-bold text-warmWhite block">Ley TEA (N° 21.545)</span>
                   <span class="text-xs text-slate-300">Abordaje para estudiantes, pacientes, familias y apoderados neurodivergentes.</span>
                 </div>
               </li>
               <li class="flex items-start gap-3 p-3 rounded-2xl bg-deepBlueLight/70 border border-white/10">
-                <i class="fa-solid fa-check-circle text-goldAccent mt-0.5"></i>
+                <i class="fa-solid fa-check-circle text-goldAccent mt-0.5 shrink-0"></i>
                 <div>
                   <span class="font-bold text-warmWhite block">Ley Karin (N° 21.643) & Género (N° 21.675)</span>
                   <span class="text-xs text-slate-300">Protocolos SUSESO/Supereduc, violencia externa y primera acogida.</span>
                 </div>
               </li>
               <li class="flex items-start gap-3 p-3 rounded-2xl bg-deepBlueLight/70 border border-white/10">
-                <i class="fa-solid fa-check-circle text-softPink mt-0.5"></i>
+                <i class="fa-solid fa-check-circle text-softPink mt-0.5 shrink-0"></i>
                 <div>
                   <span class="font-bold text-warmWhite block">Jornadas "Mente Calma, Cuerpo Activo"</span>
                   <span class="text-xs text-slate-300">Prevención del burnout + baile entretenido / zumba con Prof. Ed. Física.</span>
                 </div>
               </li>
               <li class="flex items-start gap-3 p-3 rounded-2xl bg-deepBlueLight/70 border border-white/10">
-                <i class="fa-solid fa-check-circle text-goldAccent mt-0.5"></i>
+                <i class="fa-solid fa-check-circle text-goldAccent mt-0.5 shrink-0"></i>
                 <div>
                   <span class="font-bold text-warmWhite block">Gráfica Inclusiva y Textil Corporativo</span>
                   <span class="text-xs text-slate-300">Pictogramas, flujogramas, polerones, poleras, tazones y tote bags.</span>
@@ -323,7 +328,7 @@
   <!-- =====================================================================
 3. SECCIÓN QUIÉNES SOMOS Y DIRECCIÓN ACADÉMICA (FONDO LAVANDA SUAVE)
        ===================================================================== -->
-  <section id="nosotros" class="py-20 bg-lavenderBg border-y border-lavenderBorder">
+  <section id="nosotros" class="py-20 bg-lavenderBg border-y border-lavenderBorder scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <div class="text-center max-w-3xl mx-auto mb-14">
@@ -353,26 +358,26 @@
             </p>
             <div class="grid sm:grid-cols-2 gap-3 mb-6">
               <div class="p-3.5 rounded-2xl bg-lavenderBg/80 border border-lavenderBorder flex items-center gap-3">
-                <i class="fa-solid fa-brain text-deepBlue"></i>
+                <i class="fa-solid fa-brain text-deepBlue shrink-0"></i>
                 <span class="text-xs font-semibold text-deepBlue">Psicólogos/as Laborales y Clínicos</span>
               </div>
               <div class="p-3.5 rounded-2xl bg-lavenderBg/80 border border-lavenderBorder flex items-center gap-3">
-                <i class="fa-solid fa-puzzle-piece text-deepBlue"></i>
+                <i class="fa-solid fa-puzzle-piece text-deepBlue shrink-0"></i>
                 <span class="text-xs font-semibold text-deepBlue">Ed. Diferenciales y Terapeutas Ocup.</span>
               </div>
               <div class="p-3.5 rounded-2xl bg-lavenderBg/80 border border-lavenderBorder flex items-center gap-3">
-                <i class="fa-solid fa-user-nurse text-deepBlue"></i>
+                <i class="fa-solid fa-user-nurse text-deepBlue shrink-0"></i>
                 <span class="text-xs font-semibold text-deepBlue">Enfermeros/as Calidad e IAAS</span>
               </div>
               <div class="p-3.5 rounded-2xl bg-lavenderBg/80 border border-lavenderBorder flex items-center gap-3">
-                <i class="fa-solid fa-person-running text-deepBlue"></i>
+                <i class="fa-solid fa-person-running text-deepBlue shrink-0"></i>
                 <span class="text-xs font-semibold text-deepBlue">Trabajadores Sociales y Prof. Ed. Física</span>
               </div>
             </div>
           </div>
 
           <div class="p-4 rounded-2xl bg-softPinkLight/60 border border-softPink/50 flex items-center gap-3">
-            <i class="fa-solid fa-shield-halved text-deepBlue text-lg"></i>
+            <i class="fa-solid fa-shield-halved text-deepBlue text-lg shrink-0"></i>
             <p class="text-xs text-deepBlue font-medium">
               <strong>Garantía de respaldo:</strong> Cada capacitación incluye lista oficial de asistencia, informe ejecutivo de cierre y certificados nominales foliados.
             </p>
@@ -389,7 +394,7 @@
               <span class="px-3.5 py-1 rounded-full bg-goldAccent text-deepBlue text-xs font-extrabold uppercase tracking-wider">
                 Dirección Académica y Ejecutiva
               </span>
-              <i class="fa-solid fa-award text-goldAccent text-2xl"></i>
+              <i class="fa-solid fa-award text-goldAccent text-2xl shrink-0"></i>
             </div>
 
             <h3 class="font-serif text-2xl sm:text-3xl font-bold text-warmWhite mb-1">
@@ -442,7 +447,7 @@
   <!-- =====================================================================
 4. PORTAFOLIO DE SERVICIOS ESPECIALIZADOS (CON FILTROS INTERACTIVOS)
        ===================================================================== -->
-  <section id="servicios" class="py-20 bg-warmWhite">
+  <section id="servicios" class="py-20 bg-warmWhite scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <div class="text-center max-w-3xl mx-auto mb-10">
@@ -487,7 +492,7 @@
               <span class="px-3 py-1 rounded-full bg-lavenderCard text-deepBlue text-xs font-bold">
                 Área 01 • Educación
               </span>
-              <div class="w-11 h-11 rounded-2xl bg-deepBlue text-goldAccent flex items-center justify-center">
+              <div class="w-11 h-11 rounded-2xl bg-deepBlue text-goldAccent flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-graduation-cap text-lg"></i>
               </div>
             </div>
@@ -499,20 +504,20 @@
             </p>
             <ul class="space-y-3 text-sm text-slate-700 mb-6">
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Ley TEA (N° 21.545) Integral:</strong> Manejo de Desregulaciones (DEC), ajustes razonables y comunicación accesible para <em>estudiantes, jóvenes universitarios y apoderados neurodivergentes</em>.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Ley Karin (N° 21.643) y Enfoque de Género (N° 21.675):</strong> Actualización de PEI y RICE, protocolos de violencia externa y coeducación.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Gestión Curricular y Evaluación:</strong> Lectura pedagógica de resultados SIMCE, Decreto 67 y seminarios de actualización para carreras de Educación y Salud.</span>
               </li>
             </ul>
           </div>
-          <div class="pt-4 border-t border-lavenderBorder flex items-center justify-between">
+          <div class="pt-4 border-t border-lavenderBorder flex flex-wrap items-center justify-between gap-2">
             <span class="text-xs font-semibold text-slate-500">Ejecución: Directora + Ed. Diferencial / Psicólogo</span>
             <button onclick="selectServiceInForm('Capacitación / Protocolos Educación (Ley TEA / Ley Karin / SIMCE)')" class="text-sm font-bold text-deepBlue hover:text-goldAccent transition-colors flex items-center gap-1.5">
               <span>Cotizar área</span>
@@ -528,7 +533,7 @@
               <span class="px-3 py-1 rounded-full bg-softPinkLight text-deepBlue text-xs font-bold border border-softPink/40">
                 Área 02 • Salud
               </span>
-              <div class="w-11 h-11 rounded-2xl bg-deepBlue text-softPink flex items-center justify-center">
+              <div class="w-11 h-11 rounded-2xl bg-deepBlue text-softPink flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-hospital-user text-lg"></i>
               </div>
             </div>
@@ -540,20 +545,20 @@
             </p>
             <ul class="space-y-3 text-sm text-slate-700 mb-6">
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-softPink text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-softPink text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Ley Karin en Entornos Clínicos:</strong> Protocolos SUSESO/DT y manejo de crisis y <em>violencia externa de usuarios</em> en SOME, OIRS, urgencias y boxes.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-softPink text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-softPink text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Ley TEA y Atención Preferente:</strong> Regulación sensorial en salas de espera/procedimientos y trato empático a cuidadores.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-softPink text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-softPink text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Género, Acreditación y Cursos Técnicos:</strong> Primera acogida ante violencia contra la mujer (Ley 21.675), revisión de protocolos Supersalud, IAAS, REAS y RCP básico.</span>
               </li>
             </ul>
           </div>
-          <div class="pt-4 border-t border-lavenderBorder flex items-center justify-between">
+          <div class="pt-4 border-t border-lavenderBorder flex flex-wrap items-center justify-between gap-2">
             <span class="text-xs font-semibold text-slate-500">Ejecución: Enfermeros/as, Psicólogos y Fonoaudiólogos</span>
             <button onclick="selectServiceInForm('Capacitación / Protocolos Salud (Ley Karin / Ley TEA / Acreditación)')" class="text-sm font-bold text-deepBlue hover:text-goldAccent transition-colors flex items-center gap-1.5">
               <span>Cotizar área</span>
@@ -569,7 +574,7 @@
               <span class="px-3 py-1 rounded-full bg-goldLight/60 text-deepBlue text-xs font-bold border border-goldAccent/40">
                 Área 03 • Bienestar Laboral
               </span>
-              <div class="w-11 h-11 rounded-2xl bg-deepBlue text-goldAccent flex items-center justify-center">
+              <div class="w-11 h-11 rounded-2xl bg-deepBlue text-goldAccent flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-heart-circle-check text-lg"></i>
               </div>
             </div>
@@ -581,20 +586,20 @@
             </p>
             <ul class="space-y-3 text-sm text-slate-700 mb-6">
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Bloque 1 — Contención y Prevención del Burnout:</strong> Herramientas prácticas contra la fatiga por compasión y sobrecarga laboral (con Psicólogo/a especialista).</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Bloque 2 — Activación Física y Baile Entretenido:</strong> Sesión dinámica de zumba y juegos cooperativos con <em>Profesor de Educación Física</em> adaptada a todas las edades.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Opción con Recuerdo Institucional:</strong> Posibilidad de sumar poleras dry-fit sublimadas o tazones personalizados para todo el equipo.</span>
               </li>
             </ul>
           </div>
-          <div class="pt-4 border-t border-lavenderBorder flex items-center justify-between">
+          <div class="pt-4 border-t border-lavenderBorder flex flex-wrap items-center justify-between gap-2">
             <span class="text-xs font-semibold text-slate-500">Ideal Cierre de Año, Bienestar y SEP</span>
             <button onclick="selectServiceInForm('Jornada de Autocuidado Mente Calma, Cuerpo Activo')" class="text-sm font-bold text-deepBlue hover:text-goldAccent transition-colors flex items-center gap-1.5">
               <span>Cotizar jornada</span>
@@ -610,7 +615,7 @@
               <span class="px-3 py-1 rounded-full bg-lavenderCard text-deepBlue text-xs font-bold">
                 Área 04 • Gráfica, Web y Textil
               </span>
-              <div class="w-11 h-11 rounded-2xl bg-deepBlue text-goldAccent flex items-center justify-center">
+              <div class="w-11 h-11 rounded-2xl bg-deepBlue text-goldAccent flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-palette text-lg"></i>
               </div>
             </div>
@@ -622,20 +627,20 @@
             </p>
             <ul class="space-y-3 text-sm text-slate-700 mb-6">
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Kits Visuales y Señalética Normativa:</strong> Pictogramas TEA laminados para aulas, salas de calma y box clínicos, más flujogramas murales Ley Karin y Género.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Indumentaria y Sublimación Corporativa:</strong> Polerones institucionales, poleras de staff/jornadas, tazones, tote bags ecológicas y lanyards con credencial.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Desarrollo Web Institucional:</strong> Sitios web responsivos con repositorio de reglamentos y landing pages de admisión o campañas.</span>
               </li>
             </ul>
           </div>
-          <div class="pt-4 border-t border-lavenderBorder flex items-center justify-between">
+          <div class="pt-4 border-t border-lavenderBorder flex flex-wrap items-center justify-between gap-2">
             <span class="text-xs font-semibold text-slate-500">Despacho directo regional</span>
             <button onclick="selectServiceInForm('Merchandising Institucional / Señalética TEA / Sitio Web')" class="text-sm font-bold text-deepBlue hover:text-goldAccent transition-colors flex items-center gap-1.5">
               <span>Cotizar productos</span>
@@ -651,7 +656,7 @@
               <span class="px-3 py-1 rounded-full bg-goldLight/60 text-deepBlue text-xs font-bold border border-goldAccent/40">
                 Área 05 • Emprendimiento y Pymes
               </span>
-              <div class="w-11 h-11 rounded-2xl bg-deepBlue text-goldAccent flex items-center justify-center">
+              <div class="w-11 h-11 rounded-2xl bg-deepBlue text-goldAccent flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-briefcase text-lg"></i>
               </div>
             </div>
@@ -663,34 +668,32 @@
             </p>
             <ul class="space-y-3 text-sm text-slate-700 mb-6">
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Tu Empresa en un Día:</strong> Redacción y constitución de sociedades (SpA, EIRL o Ltda.) según tu rubro.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Inicio de Actividades en el SII:</strong> Selección de códigos de actividad económica, obtención de e-RUT y orientación tributaria inicial.</span>
               </li>
               <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5"></i>
+                <i class="fa-solid fa-star text-goldAccent text-xs mt-1.5 shrink-0"></i>
                 <span><strong>Puesta en Marcha:</strong> Orientación para facturación electrónica y opción de sumar sitio web, identidad visual o merchandising para tu nuevo negocio.</span>
               </li>
             </ul>
           </div>
           <div class="pt-4 border-t border-lavenderBorder flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-  <span class="text-xs font-semibold text-slate-500">Modalidad online para todo Chile</span>
-
-  <div class="flex flex-wrap items-center gap-4">
-    <a href="/formalizacion-de-empresas/"
-       class="text-sm font-bold text-deepBlue hover:text-goldAccent transition-colors">
-      Ver servicio <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
-    </a>
-
-    <button onclick="selectServiceInForm('Constitución de Empresas y Formalización (Tu Empresa en un Día + SII)')"
-       class="text-sm font-bold text-deepBlue hover:text-goldAccent transition-colors flex items-center gap-1.5">
-      Cotizar servicio <i class="fa-solid fa-arrow-right text-xs"></i>
-    </button>
-  </div>
-</div>
+            <span class="text-xs font-semibold text-slate-500">Modalidad online para todo Chile</span>
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="/formalizacion-de-empresas/"
+                 class="text-sm font-bold text-deepBlue hover:text-goldAccent transition-colors">
+                Ver servicio <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+              </a>
+              <button onclick="selectServiceInForm('Constitución de Empresas y Formalización (Tu Empresa en un Día + SII)')"
+                 class="text-sm font-bold text-deepBlue hover:text-goldAccent transition-colors flex items-center gap-1.5">
+                Cotizar servicio <i class="fa-solid fa-arrow-right text-xs"></i>
+              </button>
+            </div>
+          </div>
         </div>
 
       </div>
@@ -707,10 +710,7 @@
           <a href="/inclusion-ley-tea/" class="rounded-xl bg-white border border-lavenderBorder p-4 text-sm font-bold text-deepBlue hover:border-goldAccent hover:shadow-sm transition-all">Inclusión y Ley TEA <span class="text-goldAccent">→</span></a>
           <a href="/bienestar-laboral/" class="rounded-xl bg-white border border-lavenderBorder p-4 text-sm font-bold text-deepBlue hover:border-goldAccent hover:shadow-sm transition-all">Bienestar laboral <span class="text-goldAccent">→</span></a>
           <a href="/diseno-web-grafica-merchandising/" class="rounded-xl bg-white border border-lavenderBorder p-4 text-sm font-bold text-deepBlue hover:border-goldAccent hover:shadow-sm transition-all">Diseño web, gráfica y merchandising <span class="text-goldAccent">→</span></a>
-	  <a href="/formalizacion-de-empresas/"
-   class="rounded-xl bg-white border border-lavenderBorder p-4 text-sm font-bold text-deepBlue hover:border-goldAccent hover:shadow-sm transition-all">
-   Creación y formalización de empresas <span class="text-goldAccent">→</span>
-</a>
+          <a href="/formalizacion-de-empresas/" class="rounded-xl bg-white border border-lavenderBorder p-4 text-sm font-bold text-deepBlue hover:border-goldAccent hover:shadow-sm transition-all">Creación y formalización de empresas <span class="text-goldAccent">→</span></a>
         </div>
       </div>
     </div>
@@ -719,7 +719,7 @@
   <!-- =====================================================================
 5. SECCIÓN DESTACADA: JORNADA ACTIVA Y MERCHANDISING
        ===================================================================== -->
-  <section id="jornadas-activas" class="py-20 bg-lavenderBg border-y border-lavenderBorder">
+  <section id="jornadas-activas" class="py-20 bg-lavenderBg border-y border-lavenderBorder scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <div class="bg-deepBlue rounded-3xl p-8 sm:p-12 text-warmWhite shadow-xl border border-goldAccent/40 mb-16">
@@ -759,19 +759,19 @@
             </h3>
             <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
               <li class="flex items-center gap-2.5">
-                <i class="fa-solid fa-circle-check text-goldAccent"></i>
+                <i class="fa-solid fa-circle-check text-goldAccent shrink-0"></i>
                 <span>Dupla profesional en terreno (Psicólogo/a + Prof. Ed. Física).</span>
               </li>
               <li class="flex items-center gap-2.5">
-                <i class="fa-solid fa-circle-check text-goldAccent"></i>
+                <i class="fa-solid fa-circle-check text-goldAccent shrink-0"></i>
                 <span>Dinámicas adaptadas a todas las edades y condiciones físicas.</span>
               </li>
               <li class="flex items-center gap-2.5">
-                <i class="fa-solid fa-circle-check text-goldAccent"></i>
+                <i class="fa-solid fa-circle-check text-goldAccent shrink-0"></i>
                 <span>Informe ejecutivo de cierre y certificados nominales foliados.</span>
               </li>
               <li class="flex items-center gap-2.5">
-                <i class="fa-solid fa-circle-check text-softPink"></i>
+                <i class="fa-solid fa-circle-check text-softPink shrink-0"></i>
                 <span><strong>Opción Pack:</strong> Suma 25 poleras dry-fit o tazones con tu logo.</span>
               </li>
             </ul>
@@ -782,7 +782,7 @@
         </div>
       </div>
 
-      <div id="merchandising" class="pt-4">
+      <div id="merchandising" class="pt-4 scroll-mt-24">
         <div class="text-center max-w-3xl mx-auto mb-10">
           <span class="inline-block px-3.5 py-1 rounded-full bg-softPinkLight text-deepBlue text-xs font-bold uppercase tracking-wider mb-3 border border-softPink/50">
             Producción Textil y Gráfica
@@ -843,7 +843,7 @@
   <!-- =====================================================================
 6. PACKS INTEGRALES LLAVE EN MANO
        ===================================================================== -->
-  <section id="packs" class="py-20 bg-warmWhite">
+  <section id="packs" class="py-20 bg-warmWhite scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <div class="text-center max-w-3xl mx-auto mb-14">
@@ -869,9 +869,9 @@
               Pack “Escuela Inclusiva y Segura”
             </h3>
             <ul class="space-y-2.5 text-xs text-slate-700 mb-6">
-              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5"></i><span>Actualización RICE + Protocolo DEC (Ley TEA) + Ley Karin.</span></li>
-              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5"></i><span>1 Taller presencial equipo completo (3 hrs).</span></li>
-              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5"></i><span>Set de pictogramas TEA y flujogramas impresos.</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5 shrink-0"></i><span>Actualización RICE + Protocolo DEC (Ley TEA) + Ley Karin.</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5 shrink-0"></i><span>1 Taller presencial equipo completo (3 hrs).</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5 shrink-0"></i><span>Set de pictogramas TEA y flujogramas impresos.</span></li>
             </ul>
           </div>
           <button onclick="selectServiceInForm('Pack Escuela Inclusiva y Segura (Protocolos + Taller + Pictogramas)')" class="w-full py-2.5 px-4 rounded-xl bg-lavenderBg text-deepBlue font-bold text-xs hover:bg-deepBlue hover:text-warmWhite transition-colors border border-lavenderBorder">
@@ -891,9 +891,9 @@
               Pack “Centro de Salud Protegido”
             </h3>
             <ul class="space-y-2.5 text-xs text-slate-700 mb-6">
-              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5"></i><span>Protocolo Ley Karin (SUSESO/DT) + Atención Preferente Ley TEA.</span></li>
-              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5"></i><span>1 Taller equipos clínicos/SOME manejo de crisis (3 hrs).</span></li>
-              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5"></i><span>Pictogramas para box clínicos y flujogramas murales.</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5 shrink-0"></i><span>Protocolo Ley Karin (SUSESO/DT) + Atención Preferente Ley TEA.</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5 shrink-0"></i><span>1 Taller equipos clínicos/SOME manejo de crisis (3 hrs).</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5 shrink-0"></i><span>Pictogramas para box clínicos y flujogramas murales.</span></li>
             </ul>
           </div>
           <button onclick="selectServiceInForm('Pack Centro de Salud Protegido e Inclusivo')" class="w-full py-2.5 px-4 rounded-xl bg-deepBlue text-warmWhite font-bold text-xs hover:bg-deepBlueLight transition-colors">
@@ -910,9 +910,9 @@
               Pack “Campus Inclusivo Ley TEA”
             </h3>
             <ul class="space-y-2.5 text-xs text-slate-700 mb-6">
-              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5"></i><span>Guía/Protocolo de Ajustes Razonables DAE y evaluaciones.</span></li>
-              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5"></i><span>1 Taller para docentes y jefes de carrera (3 hrs).</span></li>
-              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5"></i><span>30 Tote bags o tazones institucionales de campaña.</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5 shrink-0"></i><span>Guía/Protocolo de Ajustes Razonables DAE y evaluaciones.</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5 shrink-0"></i><span>1 Taller para docentes y jefes de carrera (3 hrs).</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5 shrink-0"></i><span>30 Tote bags o tazones institucionales de campaña.</span></li>
             </ul>
           </div>
           <button onclick="selectServiceInForm('Pack Campus Inclusivo Ley TEA (Educación Superior)')" class="w-full py-2.5 px-4 rounded-xl bg-lavenderBg text-deepBlue font-bold text-xs hover:bg-deepBlue hover:text-warmWhite transition-colors border border-lavenderBorder">
@@ -929,9 +929,9 @@
               Pack “Admisión y Bienvenida”
             </h3>
             <ul class="space-y-2.5 text-xs text-slate-700 mb-6">
-              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5"></i><span>50 Tote bags ecológicas personalizadas con logo.</span></li>
-              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5"></i><span>50 Lanyards sublimados con credencial institucional.</span></li>
-              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5"></i><span>20 Poleras de staff de difusión para ferias vocacionales.</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5 shrink-0"></i><span>50 Tote bags ecológicas personalizadas con logo.</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5 shrink-0"></i><span>50 Lanyards sublimados con credencial institucional.</span></li>
+              <li class="flex items-start gap-2"><i class="fa-solid fa-check text-goldAccent mt-0.5 shrink-0"></i><span>20 Poleras de staff de difusión para ferias vocacionales.</span></li>
             </ul>
           </div>
           <button onclick="selectServiceInForm('Pack Admisión y Bienvenida Educación Superior (Tote bags + Lanyards + Poleras)')" class="w-full py-2.5 px-4 rounded-xl bg-lavenderBg text-deepBlue font-bold text-xs hover:bg-deepBlue hover:text-warmWhite transition-colors border border-lavenderBorder">
@@ -946,7 +946,7 @@
   <!-- =====================================================================
 7. GALERÍA DE PORTAFOLIO INSTITUCIONAL
        ===================================================================== -->
-  <section id="portafolio" class="py-20 bg-warmWhite border-t border-lavenderBorder">
+  <section id="portafolio" class="py-20 bg-warmWhite border-t border-lavenderBorder scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
@@ -962,7 +962,7 @@
           </p>
         </div>
         <div class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-2xl bg-lavenderBg border border-lavenderBorder text-xs text-deepBlue font-medium">
-          <i class="fa-solid fa-user-shield text-goldAccent text-base"></i>
+          <i class="fa-solid fa-user-shield text-goldAccent text-base shrink-0"></i>
           <span>Publicaciones bajo autorización institucional y resguardo estricto de privacidad.</span>
         </div>
       </div>
@@ -1027,7 +1027,7 @@
   <!-- =====================================================================
 8. CONTACTO Y COTIZACIÓN RÁPIDA 
        ===================================================================== -->
-  <section id="cotizar" class="py-20 bg-lavenderBg border-t border-lavenderBorder">
+  <section id="cotizar" class="py-20 bg-lavenderBg border-t border-lavenderBorder scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <div class="grid lg:grid-cols-12 gap-10 items-start">
@@ -1073,10 +1073,10 @@
               <div class="w-10 h-10 rounded-xl bg-deepBlue text-goldAccent flex items-center justify-center shrink-0">
                 <i class="fa-solid fa-envelope-open-text"></i>
               </div>
-              <div>
+              <div class="min-w-0">
                 <h3 class="font-bold text-sm text-deepBlue">Contacto Directo</h3>
-                <p class="text-xs text-slate-600 mt-0.5">
-                  Correo: <strong>contacto@estrellaustralconsultores.cl</strong><br>
+                <p class="text-xs text-slate-600 mt-0.5 break-words">
+                  Correo: <strong class="break-all">contacto@estrellaaustralconsultores.cl</strong><br>
                   WhatsApp Directo: <strong>+56 9 4521 4561</strong>
                 </p>
               </div>
@@ -1192,7 +1192,7 @@
           <!-- Mensaje de Confirmación en Pantalla -->
           <div id="quote-feedback" role="status" aria-live="polite" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-300 text-deepBlue">
             <div class="flex items-start gap-3">
-              <i class="fa-solid fa-circle-check text-emerald-600 text-xl mt-0.5"></i>
+              <i class="fa-solid fa-circle-check text-emerald-600 text-xl mt-0.5 shrink-0"></i>
               <div>
                 <h4 class="font-bold text-sm text-emerald-900">¡Hemos recibido su cotización con éxito!</h4>
                 <p class="text-xs text-slate-700 mt-1 leading-relaxed">
@@ -1221,7 +1221,7 @@
         
         <div class="space-y-4">
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-deepBlueLight border border-goldAccent/60 flex items-center justify-center">
+            <div class="w-10 h-10 rounded-xl bg-deepBlueLight border border-goldAccent/60 flex items-center justify-center shrink-0">
               <svg class="w-6 h-6 text-goldAccent" viewBox="0 0 64 64" fill="currentColor">
                 <path d="M32 4L37.5 24.5L58 30L37.5 35.5L32 56L26.5 35.5L6 30L26.5 24.5L32 4Z"/>
               </svg>
@@ -1250,14 +1250,14 @@
             <li><a href="#jornadas-activas" class="hover:text-goldAccent transition-colors">Jornadas “Mente Calma, Cuerpo Activo”</a></li>
             <li><a href="#merchandising" class="hover:text-goldAccent transition-colors">Gráfica y Merchandising</a></li>
             <li><a href="#packs" class="hover:text-goldAccent transition-colors">Packs Llave en Mano</a></li>
-	    <li class="pt-3 text-goldAccent font-bold">Nuestros servicios</li>
-	    <li><a href="/asesoria-educativa/" class="hover:text-goldAccent transition-colors">Asesoría educativa</a></li>
-	    <li><a href="/convivencia-educativa/" class="hover:text-goldAccent transition-colors">Convivencia educativa</a></li>
-	    <li><a href="/capacitacion-ley-karin/" class="hover:text-goldAccent transition-colors">Capacitación Ley Karin</a></li>
- 	    <li><a href="/inclusion-ley-tea/" class="hover:text-goldAccent transition-colors">Inclusión y Ley TEA</a></li>
-	    <li><a href="/bienestar-laboral/" class="hover:text-goldAccent transition-colors">Bienestar laboral</a></li>
-	    <li><a href="/diseno-web-grafica-merchandising/" class="hover:text-goldAccent transition-colors">Diseño web y merchandising</a></li>
-	    <li><a href="/formalizacion-de-empresas/" class="hover:text-goldAccent transition-colors">Formalización de empresas</a></li>
+            <li class="pt-3 text-goldAccent font-bold">Nuestros servicios</li>
+            <li><a href="/asesoria-educativa/" class="hover:text-goldAccent transition-colors">Asesoría educativa</a></li>
+            <li><a href="/convivencia-educativa/" class="hover:text-goldAccent transition-colors">Convivencia educativa</a></li>
+            <li><a href="/capacitacion-ley-karin/" class="hover:text-goldAccent transition-colors">Capacitación Ley Karin</a></li>
+            <li><a href="/inclusion-ley-tea/" class="hover:text-goldAccent transition-colors">Inclusión y Ley TEA</a></li>
+            <li><a href="/bienestar-laboral/" class="hover:text-goldAccent transition-colors">Bienestar laboral</a></li>
+            <li><a href="/diseno-web-grafica-merchandising/" class="hover:text-goldAccent transition-colors">Diseño web y merchandising</a></li>
+            <li><a href="/formalizacion-de-empresas/" class="hover:text-goldAccent transition-colors">Formalización de empresas</a></li>
           </ul>
         </div>
 
@@ -1272,19 +1272,19 @@
           </ul>
         </div>
 
-        <div>
+        <div class="min-w-0">
           <h4 class="font-serif font-bold text-base text-goldAccent mb-4">Contacto Directo</h4>
           <ul class="space-y-3 text-xs text-slate-300">
             <li class="flex items-start gap-2.5">
-              <i class="fa-solid fa-user-tie text-goldAccent mt-0.5"></i>
+              <i class="fa-solid fa-user-tie text-goldAccent mt-0.5 shrink-0"></i>
               <span><strong>Romina Soto Sandoval</strong><br>Directora Ejecutiva y Académica</span>
             </li>
             <li class="flex items-center gap-2.5">
-              <i class="fa-solid fa-envelope text-softPink"></i>
-              <span>contacto@estrellaustralconsultores.cl</span>
+              <i class="fa-solid fa-envelope text-softPink shrink-0"></i>
+              <span class="break-all">contacto@estrellaaustralconsultores.cl</span>
             </li>
             <li class="flex items-center gap-2.5">
-              <i class="fa-brands fa-whatsapp text-goldAccent"></i>
+              <i class="fa-brands fa-whatsapp text-goldAccent shrink-0"></i>
               <span>+56 9 4521 4561</span>
             </li>
           </ul>
