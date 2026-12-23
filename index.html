@@ -130,7 +130,22 @@
         <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium text-warmWhite/90">
           <a href="#inicio" class="hover:text-goldAccent transition-colors">Inicio</a>
           <a href="#nosotros" class="hover:text-goldAccent transition-colors">Nosotros</a>
-          <a href="#servicios" class="hover:text-goldAccent transition-colors">Servicios</a>
+          <div class="relative group">
+            <a href="#servicios" class="hover:text-goldAccent transition-colors inline-flex items-center gap-1.5" aria-haspopup="true">
+              Servicios <i class="fa-solid fa-chevron-down text-[10px]"></i>
+            </a>
+            <div class="absolute left-0 top-full pt-3 w-72 hidden group-hover:block group-focus-within:block z-50">
+              <div class="rounded-xl bg-deepBlue border border-goldAccent/40 shadow-2xl p-2 space-y-1">
+                <a href="/asesoria-educativa/" class="block rounded-lg px-4 py-2.5 text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent transition-colors">Asesoría Educativa</a>
+                <a href="/bienestar-laboral/" class="block rounded-lg px-4 py-2.5 text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent transition-colors">Bienestar Laboral</a>
+                <a href="/capacitacion-ley-karin/" class="block rounded-lg px-4 py-2.5 text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent transition-colors">Capacitación Ley Karin</a>
+                <a href="/convivencia-educativa/" class="block rounded-lg px-4 py-2.5 text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent transition-colors">Convivencia Educativa</a>
+                <a href="/diseno-web-grafica-merchandising/" class="block rounded-lg px-4 py-2.5 text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent transition-colors">Diseño Web, Gráfica y Merchandising</a>
+                <a href="/formalizacion-de-empresas/" class="block rounded-lg px-4 py-2.5 text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent transition-colors">Formalización de Empresas</a>
+                <a href="/inclusion-ley-tea/" class="block rounded-lg px-4 py-2.5 text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent transition-colors">Inclusión y Ley TEA</a>
+              </div>
+            </div>
+          </div>
           <a href="#jornadas-activas" class="hover:text-goldAccent transition-colors flex items-center gap-1.5">
             <span>Jornadas Activas</span>
             <span class="w-2 h-2 rounded-full bg-softPink"></span>
@@ -153,7 +168,14 @@
     <div id="mobile-menu" class="hidden lg:hidden bg-deepBlue border-t border-goldAccent/20 px-4 pt-3 pb-6 space-y-2 shadow-xl">
       <a href="#inicio" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Inicio</a>
       <a href="#nosotros" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Nosotros y Dirección</a>
-      <a href="#servicios" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Áreas de Servicio</a>
+      <div class="px-4 pt-2 pb-1 text-xs font-bold uppercase tracking-wider text-goldAccent">Nuestros servicios</div>
+      <a href="/asesoria-educativa/" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Asesoría Educativa</a>
+      <a href="/bienestar-laboral/" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Bienestar Laboral</a>
+      <a href="/capacitacion-ley-karin/" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Capacitación Ley Karin</a>
+      <a href="/convivencia-educativa/" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Convivencia Educativa</a>
+      <a href="/diseno-web-grafica-merchandising/" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Diseño Web, Gráfica y Merchandising</a>
+      <a href="/formalizacion-de-empresas/" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Formalización de Empresas</a>
+      <a href="/inclusion-ley-tea/" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Inclusión y Ley TEA</a>
       <a href="#jornadas-activas" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Jornadas Activas "Mente Calma, Cuerpo Activo"</a>
       <a href="#merchandising" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Gráfica y Merchandising</a>
       <a href="#portafolio" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Galería de Portafolio</a>
