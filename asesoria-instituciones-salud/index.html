@@ -17,7 +17,27 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>tailwind.config={theme:{extend:{colors:{warmWhite:'#FDFBF7',deepBlue:'#132544',deepBlueLight:'#1E3A68',goldAccent:'#D4AF37',lavenderBg:'#F3EFFB',lavenderCard:'#E8E2F7',lavenderBorder:'#D8CEF0',softPink:'#E8A2B8',softPinkLight:'#F9E6EC'},fontFamily:{sans:['"Plus Jakarta Sans"','sans-serif'],serif:['"Playfair Display"','serif']}}}};</script>
-<style>body{background:#FDFBF7;color:#132544;font-family:'Plus Jakarta Sans',sans-serif}.content{max-width:900px;margin:auto}</style>
+<style>
+*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FDFBF7;color:#132544;font-family:'Plus Jakarta Sans',sans-serif;min-width:320px}
+.content{width:100%;max-width:900px;margin:0 auto}
+img,svg{max-width:100%}
+a{overflow-wrap:anywhere}
+footer a{display:inline-block;max-width:100%}
+@media(max-width:640px){
+  .content{padding-left:18px;padding-right:18px;padding-top:34px;padding-bottom:38px}
+  .content h1{font-size:clamp(2rem,9vw,2.65rem);line-height:1.12;overflow-wrap:break-word}
+  .content h2{line-height:1.2}
+  .content p,.content li{overflow-wrap:break-word}
+  .content article{min-width:0}
+  .content section{min-width:0}
+  .content .rounded-3xl{border-radius:20px}
+  .ea-mobile-nav{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+  footer{padding-left:16px!important;padding-right:16px!important;overflow-wrap:anywhere}
+}
+</style>
 <style id="ea-shared-navigation">
 body{padding-top:80px!important}
 .ea-site-header{position:fixed;top:0;left:0;right:0;z-index:9999;background:rgba(19,37,68,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(212,175,55,.3);box-shadow:0 5px 18px rgba(0,0,0,.14);color:#FDFBF7;font-family:'Plus Jakarta Sans',Arial,sans-serif;line-height:1.4}
