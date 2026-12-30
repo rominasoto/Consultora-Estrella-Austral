@@ -133,7 +133,7 @@
         </a>
 
         <!-- Menú Desktop -->
-        <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium text-warmWhite/90">
+        <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-warmWhite/90">
           <a href="#inicio" class="hover:text-goldAccent transition-colors">Inicio</a>
           <a href="#nosotros" class="hover:text-goldAccent transition-colors">Nosotros</a>
           <a href="#modalidades" class="hover:text-goldAccent transition-colors">Cómo trabajamos</a>
@@ -154,6 +154,10 @@
               </div>
             </div>
           </div>
+          <a href="#aplicaciones" class="hover:text-goldAccent transition-colors flex items-center gap-1.5">
+            <span>Aplicaciones</span>
+            <span class="w-2 h-2 rounded-full bg-goldAccent"></span>
+          </a>
           <a href="#jornadas-activas" class="hover:text-goldAccent transition-colors flex items-center gap-1.5">
             <span>Jornadas Activas</span>
             <span class="w-2 h-2 rounded-full bg-softPink"></span>
@@ -177,6 +181,7 @@
       <a href="#inicio" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Inicio</a>
       <a href="#nosotros" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Nosotros y Dirección</a>
       <a href="#modalidades" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Cómo trabajamos</a>
+      <a href="#aplicaciones" class="mobile-link block px-4 py-2.5 rounded-lg text-goldAccent hover:bg-deepBlueLight font-bold">Aplicaciones (Conty, Pizarra Pro, Sigo Aquí)</a>
       <div class="px-4 pt-2 pb-1 text-xs font-bold uppercase tracking-wider text-goldAccent">Nuestros servicios</div>
       <a href="/asesoria-educativa/" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Asesoría Educativa</a>
       <a href="/bienestar-laboral/" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Bienestar Laboral</a>
@@ -465,6 +470,118 @@
         <article class="rounded-2xl border border-lavenderBorder bg-warmWhite p-6"><div class="w-12 h-12 rounded-xl bg-lavenderCard text-deepBlue flex items-center justify-center mb-4"><i class="fa-solid fa-file-circle-check text-xl"></i></div><h3 class="font-bold text-deepBlue text-lg mb-2">Entregas presenciales</h3><p class="text-sm text-slate-600">Los proyectos documentales pueden desarrollarse a distancia y contemplar presentación, explicación y entrega presencial cuando se cotice esa modalidad.</p></article>
       </div>
       <p class="text-center text-xs text-slate-500 mt-6">Cobertura, fechas, profesionales participantes, traslados y costos se confirman en cada cotización.</p>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+4.5 SECCIÓN APARTE: ECOSISTEMA DE APLICACIONES (CON PESTAÑAS)
+       ===================================================================== -->
+  <section id="aplicaciones" class="py-20 bg-lavenderBg border-b border-lavenderBorder scroll-mt-24">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      
+      <div class="text-center space-y-2">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-goldLight/70 text-deepBlue text-xs font-bold uppercase tracking-wider border border-goldAccent/50">
+          Ecosistema Digital • Estrella Austral
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-deepBlue">
+          Nuestras Aplicaciones
+        </h2>
+        <p class="text-sm sm:text-base text-slate-700 max-w-2xl mx-auto">
+          Selecciona una aplicación en las pestañas superiores para conocer sus funciones y acceder directamente.
+        </p>
+      </div>
+
+      <!-- Pestañas (Tabs) -->
+      <div class="flex flex-wrap justify-center gap-2 bg-warmWhite p-2 rounded-2xl border border-lavenderBorder shadow-sm w-fit mx-auto" role="tablist">
+        <button type="button" onclick="mostrarApp('conty')" id="tab-btn-conty"
+                class="app-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-deepBlue text-warmWhite shadow transition-all">
+          <i class="fa-solid fa-calculator text-goldAccent mr-1.5"></i> Conty
+        </button>
+        <button type="button" onclick="mostrarApp('pizarra')" id="tab-btn-pizarra"
+                class="app-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold text-deepBlue hover:bg-lavenderCard transition-all">
+          <i class="fa-solid fa-chalkboard text-goldAccent mr-1.5"></i> Pizarra Pro
+        </button>
+        <button type="button" onclick="mostrarApp('sigoaqui')" id="tab-btn-sigoaqui"
+                class="app-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold text-deepBlue hover:bg-lavenderCard transition-all">
+          <i class="fa-solid fa-heart text-softPink mr-1.5"></i> Sigo Aquí
+        </button>
+      </div>
+
+      <!-- Panel 1: CONTY -->
+      <div id="tab-app-conty" class="app-tab-panel bg-warmWhite rounded-3xl border-2 border-goldAccent/50 shadow-lg p-8 md:p-10 flex flex-col md:flex-row items-center gap-8">
+        <div class="shrink-0 w-24 h-24 rounded-3xl bg-gradient-to-tr from-blue-600 to-emerald-400 flex items-center justify-center text-white font-extrabold text-5xl shadow-lg">
+          C
+        </div>
+        <div class="flex-1 text-center md:text-left space-y-3">
+          <span class="inline-block bg-emerald-100 text-emerald-700 text-xs font-extrabold px-3 py-1 rounded-full uppercase">
+            Disponible Ahora • Prueba 3 Días
+          </span>
+          <h3 class="font-serif text-2xl md:text-3xl font-bold text-deepBlue">
+            Conty — Contador Virtual PyME
+          </h3>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            Gestiona facturas, boletas, honorarios (15,25%), cotizaciones PDF, Formulario 29, Operación Renta y liquidaciones de sueldo desde un solo lugar.
+          </p>
+          <div class="pt-2 flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
+            <a href="https://conty.estrellaaustralconsultores.cl" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 bg-deepBlue hover:bg-deepBlueLight text-warmWhite font-bold px-6 py-3 rounded-xl text-sm shadow transition">
+              <span>Abrir Conty</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-goldAccent text-xs"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 2: PIZARRA PRO -->
+      <div id="tab-app-pizarra" class="app-tab-panel hidden bg-warmWhite rounded-3xl border border-lavenderBorder shadow-lg p-8 md:p-10 flex flex-col md:flex-row items-center gap-8">
+        <div class="shrink-0 w-24 h-24 rounded-3xl bg-gradient-to-tr from-indigo-600 to-sky-400 flex items-center justify-center text-white font-extrabold text-4xl shadow-lg">
+          PP
+        </div>
+        <div class="flex-1 text-center md:text-left space-y-3">
+          <span class="inline-block bg-goldLight/80 text-deepBlue text-xs font-extrabold px-3 py-1 rounded-full uppercase border border-goldAccent/40">
+            Próximamente
+          </span>
+          <h3 class="font-serif text-2xl md:text-3xl font-bold text-deepBlue">
+            Pizarra Pro — Gestión y Planificación Escolar
+          </h3>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            Plataforma de planificación educativa y gestión escolar alineada con los lineamientos del MINEDUC para facilitar la labor docente y directiva.
+          </p>
+          <div class="pt-2">
+            <button type="button" disabled
+                    class="inline-flex items-center justify-center gap-2 bg-lavenderCard text-deepBlue/60 font-bold px-6 py-3 rounded-xl text-sm cursor-not-allowed">
+              <i class="fa-solid fa-clock text-xs"></i>
+              <span>En lanzamiento</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 3: SIGO AQUÍ -->
+      <div id="tab-app-sigoaqui" class="app-tab-panel hidden bg-warmWhite rounded-3xl border border-lavenderBorder shadow-lg p-8 md:p-10 flex flex-col md:flex-row items-center gap-8">
+        <div class="shrink-0 w-24 h-24 rounded-3xl bg-gradient-to-tr from-purple-600 to-rose-400 flex items-center justify-center text-white font-extrabold text-4xl shadow-lg">
+          SA
+        </div>
+        <div class="flex-1 text-center md:text-left space-y-3">
+          <span class="inline-block bg-softPinkLight text-deepBlue text-xs font-extrabold px-3 py-1 rounded-full uppercase border border-softPink/50">
+            Próximamente
+          </span>
+          <h3 class="font-serif text-2xl md:text-3xl font-bold text-deepBlue">
+            Sigo Aquí — Espacio Memorial
+          </h3>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            Aplicación web diseñada como un espacio digital cercano y respetuoso de acompañamiento y memoria.
+          </p>
+          <div class="pt-2">
+            <button type="button" disabled
+                    class="inline-flex items-center justify-center gap-2 bg-lavenderCard text-deepBlue/60 font-bold px-6 py-3 rounded-xl text-sm cursor-not-allowed">
+              <i class="fa-solid fa-clock text-xs"></i>
+              <span>En lanzamiento</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -1286,6 +1403,7 @@
           <ul class="space-y-2.5 text-xs text-slate-300">
             <li><a href="#inicio" class="hover:text-goldAccent transition-colors">Inicio</a></li>
             <li><a href="#nosotros" class="hover:text-goldAccent transition-colors">Dirección Académica y Equipo</a></li>
+            <li><a href="#aplicaciones" class="hover:text-goldAccent transition-colors text-goldAccent font-semibold">Aplicaciones (Conty, Pizarra Pro, Sigo Aquí)</a></li>
             <li><a href="#servicios" class="hover:text-goldAccent transition-colors">Áreas de Servicio</a></li>
             <li><a href="#jornadas-activas" class="hover:text-goldAccent transition-colors">Jornadas “Mente Calma, Cuerpo Activo”</a></li>
             <li><a href="#merchandising" class="hover:text-goldAccent transition-colors">Gráfica y Merchandising</a></li>
@@ -1353,7 +1471,7 @@
   </a>
 
   <!-- =====================================================================
-       JAVASCRIPT INTERACTIVO (MENÚ MÓVIL, FILTROS Y ENVÍO WEB3FORMS)
+       JAVASCRIPT INTERACTIVO (MENÚ MÓVIL, PESTAÑAS APPS, FILTROS Y WEB3FORMS)
        ===================================================================== -->
   <script>
     const FORM_ENDPOINT = "https://api.web3forms.com/submit";
@@ -1373,7 +1491,23 @@
       });
     });
 
-    // 2. Filtro Interactivo de Áreas de Servicio
+    // 2. Pestañas de la sección Aplicaciones
+    function mostrarApp(appId) {
+      document.querySelectorAll('.app-tab-panel').forEach(panel => {
+        panel.classList.add('hidden');
+      });
+      document.querySelectorAll('.app-tab-btn').forEach(btn => {
+        btn.classList.remove('bg-deepBlue', 'text-warmWhite', 'shadow');
+        btn.classList.add('text-deepBlue', 'hover:bg-lavenderCard');
+      });
+
+      document.getElementById('tab-app-' + appId).classList.remove('hidden');
+      const activeBtn = document.getElementById('tab-btn-' + appId);
+      activeBtn.classList.add('bg-deepBlue', 'text-warmWhite', 'shadow');
+      activeBtn.classList.remove('text-deepBlue', 'hover:bg-lavenderCard');
+    }
+
+    // 3. Filtro Interactivo de Áreas de Servicio
     const filterButtons = document.querySelectorAll('.filter-btn');
     const serviceCards = document.querySelectorAll('.service-card');
 
@@ -1399,7 +1533,7 @@
       });
     });
 
-    // 3. Pre-seleccionar servicio o pack en el formulario y hacer scroll suave
+    // 4. Pre-seleccionar servicio o pack en el formulario y hacer scroll suave
     function selectServiceInForm(serviceValue) {
       const selectEl = document.getElementById('servicio');
       if (selectEl) {
@@ -1413,7 +1547,7 @@
       document.getElementById('cotizar').scrollIntoView({ behavior: 'smooth' });
     }
 
-    // 4. Envío del formulario por Web3Forms 
+    // 5. Envío del formulario por Web3Forms 
     const quoteForm = document.getElementById('quote-form');
     const submitQuoteBtn = document.getElementById('submit-quote-btn');
     const quoteFeedback = document.getElementById('quote-feedback');
