@@ -473,7 +473,7 @@
     </div>
   </section>
 
-  <!-- =====================================================================
+ <!-- =====================================================================
 4.5 SECCIÓN APARTE: ECOSISTEMA DE APLICACIONES (CON PESTAÑAS)
        ===================================================================== -->
   <section id="aplicaciones" class="py-20 bg-lavenderBg border-b border-lavenderBorder scroll-mt-24">
@@ -494,15 +494,19 @@
       <!-- Pestañas (Tabs) -->
       <div class="flex flex-wrap justify-center gap-2 bg-warmWhite p-2 rounded-2xl border border-lavenderBorder shadow-sm w-fit mx-auto" role="tablist">
         <button type="button" onclick="mostrarApp('conty')" id="tab-btn-conty"
-                class="app-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-deepBlue text-warmWhite shadow transition-all">
+                class="app-tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold bg-deepBlue text-warmWhite shadow transition-all">
           <i class="fa-solid fa-calculator text-goldAccent mr-1.5"></i> Conty
         </button>
         <button type="button" onclick="mostrarApp('pizarra')" id="tab-btn-pizarra"
-                class="app-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold text-deepBlue hover:bg-lavenderCard transition-all">
-          <i class="fa-solid fa-chalkboard text-goldAccent mr-1.5"></i> Pizarra Pro
+                class="app-tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold text-deepBlue hover:bg-lavenderCard transition-all">
+          <i class="fa-solid fa-school text-teal-600 mr-1.5"></i> Pizarra Pro
+        </button>
+        <button type="button" onclick="mostrarApp('pizarradoc')" id="tab-btn-pizarradoc"
+                class="app-tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold text-deepBlue hover:bg-lavenderCard transition-all">
+          <i class="fa-solid fa-chalkboard-user text-blue-600 mr-1.5"></i> Pizarra Pro Docentes
         </button>
         <button type="button" onclick="mostrarApp('sigoaqui')" id="tab-btn-sigoaqui"
-                class="app-tab-btn px-5 py-2.5 rounded-xl text-sm font-bold text-deepBlue hover:bg-lavenderCard transition-all">
+                class="app-tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold text-deepBlue hover:bg-lavenderCard transition-all">
           🪻 Sigo Aquí
         </button>
       </div>
@@ -532,24 +536,30 @@
         </div>
       </div>
 
-      <!-- Panel 2: PIZARRA PRO -->
-      <div id="tab-app-pizarra" class="app-tab-panel hidden bg-warmWhite rounded-3xl border border-lavenderBorder shadow-lg p-8 md:p-10 flex flex-col md:flex-row items-center gap-8">
-        <div class="shrink-0 w-24 h-24 rounded-3xl bg-gradient-to-tr from-indigo-600 to-sky-400 flex items-center justify-center text-white font-extrabold text-4xl shadow-lg">
-          PP
+      <!-- Panel 2: PIZARRA PRO (COLEGIOS / INSTITUCIONAL) -->
+      <div id="tab-app-pizarra" class="app-tab-panel hidden bg-white rounded-3xl border border-teal-200 shadow-lg p-8 md:p-10 flex flex-col md:flex-row items-center gap-8">
+        <div class="shrink-0 w-24 h-24 rounded-3xl bg-[#0F172A] border-2 border-[#0D9488] flex items-center justify-center shadow-lg">
+          <svg width="56" height="56" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="6" width="40" height="28" rx="6" fill="#0D9488" stroke="#5EEAD4" stroke-width="2.5"/>
+            <rect x="8" y="10" width="32" height="20" rx="3" fill="#0F172A"/>
+            <path d="M14 23L20 17L25 21L34 13" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="34" cy="13" r="2.5" fill="#F59E0B"/>
+            <path d="M16 34L12 42M32 34L36 42M24 34V40" stroke="#93C5FD" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
         </div>
         <div class="flex-1 text-center md:text-left space-y-3">
-          <span class="inline-block bg-goldLight/80 text-deepBlue text-xs font-extrabold px-3 py-1 rounded-full uppercase border border-goldAccent/40">
-            Próximamente
+          <span class="inline-block bg-teal-100 text-teal-800 text-xs font-extrabold px-3 py-1 rounded-full uppercase">
+            Versión Colegios • Próximamente
           </span>
-          <h3 class="font-serif text-2xl md:text-3xl font-bold text-deepBlue">
-            Pizarra Pro — Gestión y Planificación Escolar
+          <h3 class="font-serif text-2xl md:text-3xl font-bold text-[#0F172A]">
+            Pizarra Pro — Gestión Institucional y Libro Digital
           </h3>
-          <p class="text-sm text-slate-700 leading-relaxed">
-            Plataforma de planificación educativa y gestión escolar alineada con los lineamientos del MINEDUC para facilitar la labor docente y directiva.
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Solución integral para jardines infantiles, colegios y liceos: libro de clases digital, calificaciones, asistencia, informes PIE (D.170/D.83), portal de apoderados y exportación compatible con SIGE.
           </p>
-          <div class="pt-2">
+          <div class="pt-2 flex flex-wrap gap-3 justify-center md:justify-start">
             <button type="button" disabled
-                    class="inline-flex items-center justify-center gap-2 bg-lavenderCard text-deepBlue/60 font-bold px-6 py-3 rounded-xl text-sm cursor-not-allowed">
+                    class="inline-flex items-center justify-center gap-2 bg-slate-200 text-slate-500 font-bold px-6 py-3 rounded-xl text-sm cursor-not-allowed">
               <i class="fa-solid fa-clock text-xs"></i>
               <span>En lanzamiento</span>
             </button>
@@ -557,7 +567,38 @@
         </div>
       </div>
 
-<!-- Panel 3: SIGO AQUÍ -->
+      <!-- Panel 3: PIZARRA PRO DOCENTES -->
+      <div id="tab-app-pizarradoc" class="app-tab-panel hidden bg-white rounded-3xl border border-blue-200 shadow-lg p-8 md:p-10 flex flex-col md:flex-row items-center gap-8">
+        <div class="shrink-0 w-24 h-24 rounded-3xl bg-gradient-to-tr from-[#1D4ED8] to-[#0D9488] flex items-center justify-center shadow-lg">
+          <svg width="56" height="56" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="6" width="40" height="28" rx="6" fill="#1D4ED8" stroke="#93C5FD" stroke-width="2.5"/>
+            <rect x="8" y="10" width="32" height="20" rx="3" fill="#0F172A"/>
+            <path d="M14 23L20 17L25 21L34 13" stroke="#5EEAD4" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="34" cy="13" r="2.5" fill="#F59E0B"/>
+            <path d="M16 34L12 42M32 34L36 42M24 34V40" stroke="#E0F2FE" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="flex-1 text-center md:text-left space-y-3">
+          <span class="inline-block bg-blue-100 text-blue-800 text-xs font-extrabold px-3 py-1 rounded-full uppercase">
+            Versión Individual • Próximamente
+          </span>
+          <h3 class="font-serif text-2xl md:text-3xl font-bold text-[#0F172A]">
+            Pizarra Pro Docentes — Asistente Pedagógico
+          </h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Diseñada para educadoras y docentes: planificaciones con DUA, evaluaciones y rúbricas (Decreto 67), guías, juegos interactivos, observaciones e informes cualitativos y PIE en un solo espacio.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-3 justify-center md:justify-start">
+            <button type="button" disabled
+                    class="inline-flex items-center justify-center gap-2 bg-slate-200 text-slate-500 font-bold px-6 py-3 rounded-xl text-sm cursor-not-allowed">
+              <i class="fa-solid fa-clock text-xs"></i>
+              <span>En lanzamiento</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 4: SIGO AQUÍ -->
       <div id="tab-app-sigoaqui" class="app-tab-panel hidden bg-[#F6F2F9] rounded-3xl border border-[#E4D9EE] shadow-lg p-8 md:p-10 flex flex-col md:flex-row items-center gap-8">
         <div class="shrink-0 w-24 h-24 rounded-3xl bg-white border border-[#E4D9EE] flex items-center justify-center text-5xl shadow-md">
           🪻
@@ -584,7 +625,6 @@
 
     </div>
   </section>
-
   <section id="servicios" class="py-20 bg-warmWhite scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
