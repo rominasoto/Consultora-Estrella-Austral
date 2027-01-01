@@ -182,7 +182,7 @@
       <a href="#inicio" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Inicio</a>
       <a href="#nosotros" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Nosotros y Dirección</a>
       <a href="#modalidades" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Cómo trabajamos</a>
-      <a href="#aplicaciones" class="mobile-link block px-4 py-2.5 rounded-lg text-goldAccent hover:bg-deepBlueLight font-bold">Aplicaciones (Conty, Pizarra Pro, Sigo Aquí)</a>
+      <a href="#aplicaciones" class="mobile-link block px-4 py-2.5 rounded-lg text-goldAccent hover:bg-deepBlueLight font-bold">Aplicaciones (Conty, Pizarra Pro, Sigo Aquí, Dulce Latido)</a>
       <div class="px-4 pt-2 pb-1 text-xs font-bold uppercase tracking-wider text-goldAccent">Nuestros servicios</div>
       <a href="/asesoria-educativa/" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Asesoría Educativa</a>
       <a href="/bienestar-laboral/" class="mobile-link block px-4 py-2.5 rounded-lg text-warmWhite hover:bg-deepBlueLight hover:text-goldAccent font-medium">Bienestar Laboral</a>
@@ -456,7 +456,7 @@
   </section>
 
   <!-- =====================================================================
-4. PORTAFOLIO DE SERVICIOS ESPECIALIZADOS (CON FILTROS INTERACTIVOS)
+4. MODALIDADES
        ===================================================================== -->
   <section id="modalidades" class="py-16 bg-white border-y border-lavenderBorder scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -474,7 +474,7 @@
     </div>
   </section>
 
- <!-- =====================================================================
+  <!-- =====================================================================
 4.5 SECCIÓN APARTE: ECOSISTEMA DE APLICACIONES (CON PESTAÑAS)
        ===================================================================== -->
   <section id="aplicaciones" class="py-20 bg-lavenderBg border-b border-lavenderBorder scroll-mt-24">
@@ -510,6 +510,10 @@
                 class="app-tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold text-deepBlue hover:bg-lavenderCard transition-all">
           🪻 Sigo Aquí
         </button>
+        <button type="button" onclick="mostrarApp('dulcelatido')" id="tab-btn-dulcelatido"
+                class="app-tab-btn px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold text-deepBlue hover:bg-lavenderCard transition-all">
+          <i class="fa-solid fa-heart text-[#F4A6C1] mr-1.5"></i> Dulce Latido
+        </button>
       </div>
 
       <!-- Panel 1: CONTY -->
@@ -537,7 +541,7 @@
         </div>
       </div>
 
-<!-- Panel 2: PIZARRA PRO (COLEGIOS / INSTITUCIONAL) -->
+      <!-- Panel 2: PIZARRA PRO (COLEGIOS / INSTITUCIONAL) -->
       <div id="tab-app-pizarra" class="app-tab-panel hidden bg-white rounded-3xl border border-teal-200 shadow-lg p-8 md:p-10 flex flex-col md:flex-row items-center gap-8">
         <div class="shrink-0 w-24 h-24 rounded-3xl bg-[#0F172A] border-2 border-[#0D9488] flex items-center justify-center shadow-lg">
           <svg width="56" height="56" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -626,48 +630,49 @@
         </div>
       </div>
 
-      <!-- Tarjeta: Dulce Latido -->
-<article class="bg-white rounded-3xl p-6 border border-[#64C2B8]/30 shadow-sm hover:shadow-md transition flex flex-col justify-between">
-  <div>
-    <div class="flex items-center justify-between gap-3 mb-4">
-      <!-- Logo Dulce Latido (corazón cruzado celeste/rosa + chupete verde agua) -->
-      <div class="w-12 h-12 rounded-2xl bg-[#FAFAFC] border border-gray-100 flex items-center justify-center shrink-0">
-        <svg viewBox="0 0 120 120" class="w-9 h-9" xmlns="http://www.w3.org/2000/svg">
-          <path d="M60 36 C50 16, 16 20, 18 52 C20 76, 48 92, 74 106" fill="none" stroke="#8ECAE6" stroke-width="6.5" stroke-linecap="round"/>
-          <path d="M60 36 C70 16, 104 20, 102 52 C100 76, 72 92, 46 106" fill="none" stroke="#F4A6C1" stroke-width="6.5" stroke-linecap="round"/>
-          <path d="M35 44 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z" fill="#B39DDB"/>
-          <path d="M84 42 l1.8 4.2 l4.2 1.8 l-4.2 1.8 l-1.8 4.2 l-1.8 -4.2 l-4.2 -1.8 l4.2 -1.8 z" fill="#FFE082"/>
-          <g transform="translate(60, 62) rotate(-25)">
-            <ellipse cx="0" cy="-14" rx="8.5" ry="11" fill="#FFE082" stroke="#E8B93D" stroke-width="2"/>
-            <rect x="-15" y="-4" width="30" height="12" rx="6" fill="#64C2B8" stroke="#48A59B" stroke-width="2"/>
-            <circle cx="0" cy="2" r="4" fill="#E6F7F5"/>
-            <path d="M-8 8 C-10 20, 10 20, 8 8" fill="none" stroke="#64C2B8" stroke-width="4" stroke-linecap="round"/>
-          </g>
-        </svg>
+      <!-- Panel 5: DULCE LATIDO -->
+      <div id="tab-app-dulcelatido" class="app-tab-panel hidden bg-white rounded-3xl border border-[#64C2B8]/40 shadow-lg p-8 md:p-10 flex flex-col md:flex-row items-center gap-8">
+        <div class="shrink-0 w-24 h-24 rounded-3xl bg-[#FAFAFC] border border-gray-100 flex items-center justify-center shadow-md">
+          <svg viewBox="0 0 120 120" class="w-16 h-16" xmlns="http://www.w3.org/2000/svg">
+            <path d="M60 36 C50 16, 16 20, 18 52 C20 76, 48 92, 74 106" fill="none" stroke="#8ECAE6" stroke-width="6.5" stroke-linecap="round"/>
+            <path d="M60 36 C70 16, 104 20, 102 52 C100 76, 72 92, 46 106" fill="none" stroke="#F4A6C1" stroke-width="6.5" stroke-linecap="round"/>
+            <path d="M35 44 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 z" fill="#B39DDB"/>
+            <path d="M84 42 l1.8 4.2 l4.2 1.8 l-4.2 1.8 l-1.8 4.2 l-1.8 -4.2 l-4.2 -1.8 l4.2 -1.8 z" fill="#FFE082"/>
+            <g transform="translate(60, 62) rotate(-25)">
+              <ellipse cx="0" cy="-14" rx="8.5" ry="11" fill="#FFE082" stroke="#E8B93D" stroke-width="2"/>
+              <rect x="-15" y="-4" width="30" height="12" rx="6" fill="#64C2B8" stroke="#48A59B" stroke-width="2"/>
+              <circle cx="0" cy="2" r="4" fill="#E6F7F5"/>
+              <path d="M-8 8 C-10 20, 10 20, 8 8" fill="none" stroke="#64C2B8" stroke-width="4" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+        <div class="flex-1 text-center md:text-left space-y-3">
+          <span class="inline-block bg-[#FDF0F5] text-[#E07FA2] text-xs font-extrabold px-3 py-1 rounded-full uppercase">
+            Nueva App • Disponible ahora
+          </span>
+          <h3 class="font-serif text-2xl md:text-3xl font-bold text-[#2D3748]">
+            Dulce Latido — Acompañamiento y Estimulación
+          </h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Acompañamiento materno-infantil y estimulación temprana desde el embarazo hasta los 5 años y 11 meses. Incluye hitos del desarrollo, videos de estimulación, guías SOS Crianza, co-parenting y calendario de salud para Chile, Argentina y México.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-3 justify-center md:justify-start">
+            <a href="https://dulcelatido.estrellaaustralconsultores.cl"
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 bg-[#64C2B8] hover:bg-[#48A59B] text-white font-bold px-6 py-3 rounded-xl text-sm shadow-md transition-colors">
+              <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+              <span>Abrir Dulce Latido</span>
+            </a>
+          </div>
+        </div>
       </div>
-      <span class="text-xs font-bold px-3 py-1 rounded-full bg-[#FDF0F5] text-[#E07FA2]">
-        Nueva App
-      </span>
-    </div>
 
-    <h3 class="text-xl font-extrabold text-[#2D3748]">Dulce Latido</h3>
-    <p class="text-sm text-gray-600 mt-2 leading-relaxed">
-      Acompañamiento materno-infantil y estimulación temprana desde el embarazo hasta los 5 años y 11 meses. Incluye hitos del desarrollo, videos de estimulación, guías SOS Crianza, co-parenting y calendario de salud para Chile, Argentina y México.
-    </p>
-  </div>
-
-  <a
-    href="https://dulcelatido.estrellaaustralconsultores.cl"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="mt-6 inline-flex items-center justify-center w-full py-3 px-4 rounded-2xl bg-[#64C2B8] hover:bg-[#48A59B] text-white font-bold text-sm transition"
-  >
-    Abrir Dulce Latido →
-  </a>
-</article>
     </div>
-    
   </section>
+
+  <!-- =====================================================================
+5. SERVICIOS
+       ===================================================================== -->
   <section id="servicios" class="py-20 bg-warmWhite scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
@@ -948,7 +953,7 @@
   </section>
 
   <!-- =====================================================================
-5. SECCIÓN DESTACADA: JORNADA ACTIVA Y MERCHANDISING
+6. SECCIÓN DESTACADA: JORNADA ACTIVA Y MERCHANDISING
        ===================================================================== -->
   <section id="jornadas-activas" class="py-20 bg-lavenderBg border-y border-lavenderBorder scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1072,7 +1077,7 @@
   </section>
 
   <!-- =====================================================================
-6. PACKS INTEGRALES LLAVE EN MANO
+7. PACKS INTEGRALES LLAVE EN MANO
        ===================================================================== -->
   <section id="packs" class="py-20 bg-warmWhite scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1175,7 +1180,7 @@
   </section>
 
   <!-- =====================================================================
-7. GALERÍA DE PORTAFOLIO INSTITUCIONAL
+8. GALERÍA DE PORTAFOLIO INSTITUCIONAL
        ===================================================================== -->
   <section id="portafolio" class="py-20 bg-warmWhite border-t border-lavenderBorder scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1256,7 +1261,7 @@
   </section>
 
   <!-- =====================================================================
-8. CONTACTO Y COTIZACIÓN RÁPIDA 
+9. CONTACTO Y COTIZACIÓN RÁPIDA 
        ===================================================================== -->
   <section id="cotizar" class="py-20 bg-lavenderBg border-t border-lavenderBorder scroll-mt-24">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1453,7 +1458,7 @@
   </section>
 
   <!-- =====================================================================
-9. FOOTER (AZUL PROFUNDO + DETALLES EN DORADO Y ROSA SUAVE)
+10. FOOTER (AZUL PROFUNDO + DETALLES EN DORADO Y ROSA SUAVE)
        ===================================================================== -->
   <footer class="bg-deepBlue text-warmWhite border-t-4 border-goldAccent">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -1486,7 +1491,7 @@
           <ul class="space-y-2.5 text-xs text-slate-300">
             <li><a href="#inicio" class="hover:text-goldAccent transition-colors">Inicio</a></li>
             <li><a href="#nosotros" class="hover:text-goldAccent transition-colors">Dirección Académica y Equipo</a></li>
-            <li><a href="#aplicaciones" class="hover:text-goldAccent transition-colors text-goldAccent font-semibold">Aplicaciones (Conty, Pizarra Pro, Sigo Aquí)</a></li>
+            <li><a href="#aplicaciones" class="hover:text-goldAccent transition-colors text-goldAccent font-semibold">Aplicaciones (Conty, Pizarra Pro, Sigo Aquí, Dulce Latido)</a></li>
             <li><a href="#servicios" class="hover:text-goldAccent transition-colors">Áreas de Servicio</a></li>
             <li><a href="#jornadas-activas" class="hover:text-goldAccent transition-colors">Jornadas “Mente Calma, Cuerpo Activo”</a></li>
             <li><a href="#merchandising" class="hover:text-goldAccent transition-colors">Gráfica y Merchandising</a></li>
